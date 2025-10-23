@@ -29,15 +29,9 @@ This project provides an in-depth analysis of a year's worth of pizza sales data
 
 ### 📈 Dashboard Preview
 
-You can include an image or GIF of your dashboard here.
 
+<img width="1300" height="729" alt="image" src="https://github.com/user-attachments/assets/8f003d4f-e03e-4002-ab1e-f36cc0c76df1" />
 
-
-## Getting Started
-
-### Prerequisites
-
-To view and interact with the final dashboard:
-* [List required software, e.g., Power BI Desktop, Tableau Public Desktop, or a web link if hosted]
+<img width="1291" height="726" alt="image" src="https://github.com/user-attachments/assets/eac73823-2d1b-48d7-88d9-b6b5241d56b6" />
 
 ### Repository Structure
